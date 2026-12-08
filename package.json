@@ -25,13 +25,13 @@
     "json"
   ],
   "dependencies": {
-    "tough-cookie": "^6.0.0"
+    "tough-cookie": "^6.1.0"
   },
   "type": "module",
   "main": "dist/cookie-file-store.js",
   "types": "dist/cookie-file-store.d.ts",
   "engines": {
-    "node": ">=16"
+    "node": "^22.0.0 || ^24.0.0 || ^26.0.0"
   },
   "files": [
     "dist/**/*.js",
@@ -60,13 +60,13 @@
   },
   "license": "MIT",
   "devDependencies": {
-    "@typescript-eslint/eslint-plugin": "^8.49.0",
-    "chai": "^6.2.1",
+    "@types/node": "^22.20.7",
+    "chai": "^6.3.0",
     "chai-datetime": "^1.8.1",
-    "eslint": "^8.57.1",
-    "eslint-plugin-jsdoc": "^61.5.0",
-    "jest": "^30.2.0",
-    "standard": "^17.1.2",
-    "typescript": "^5.9.3"
+    "eslint": "^10.16.0",
+    "eslint-plugin-jsdoc": "^65.7.5",
+    "jest": "^30.5.2",
+    "neostandard": "^0.14.2",
+    "typescript": "^6.0.3"
   }
 }

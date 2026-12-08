@@ -259,9 +259,9 @@ export default class FileCookieStore extends tough.Store {
   }
 
   /** @inheritdoc */
-  findCookie(domain: tough.Nullable<string>, path: tough.Nullable<string>, key: tough.Nullable<string>, cb: tough.Callback<tough.Cookie | undefined>): void;
+  findCookie (domain: tough.Nullable<string>, path: tough.Nullable<string>, key: tough.Nullable<string>, cb: tough.Callback<tough.Cookie | undefined>): void
   /** @inheritdoc */
-  findCookie(domain: tough.Nullable<string>, path: tough.Nullable<string>, key: tough.Nullable<string>): Promise<tough.Cookie | undefined>;
+  findCookie (domain: tough.Nullable<string>, path: tough.Nullable<string>, key: tough.Nullable<string>): Promise<tough.Cookie | undefined>
   /** @inheritdoc */
   findCookie (domain: tough.Nullable<string>, path: tough.Nullable<string>, key: tough.Nullable<string>, cb?: tough.Callback<tough.Cookie | undefined>): (void | Promise<tough.Cookie | undefined>) {
     if (this.synchronous) {
@@ -311,9 +311,9 @@ export default class FileCookieStore extends tough.Store {
   }
 
   /** @inheritdoc */
-  findCookies(domain: tough.Nullable<string>, path: tough.Nullable<string>, allowSpecialUseDomain?: boolean, cb?: tough.Callback<tough.Cookie[]>): void;
+  findCookies (domain: tough.Nullable<string>, path: tough.Nullable<string>, allowSpecialUseDomain?: boolean, cb?: tough.Callback<tough.Cookie[]>): void
   /** @inheritdoc */
-  findCookies(domain: tough.Nullable<string>, path: tough.Nullable<string>, allowSpecialUseDomain?: boolean): Promise<tough.Cookie[]>;
+  findCookies (domain: tough.Nullable<string>, path: tough.Nullable<string>, allowSpecialUseDomain?: boolean): Promise<tough.Cookie[]>
   /** @inheritdoc */
   findCookies (domain: tough.Nullable<string>, path: tough.Nullable<string>, allowSpecialUseDomain?: boolean, cb?: tough.Callback<tough.Cookie[]>): (void | Promise<tough.Cookie[]>) {
     if (typeof allowSpecialUseDomain === 'function') {
@@ -404,9 +404,9 @@ export default class FileCookieStore extends tough.Store {
   }
 
   /** @inheritdoc */
-  putCookie(cookie: tough.Cookie, cb: tough.ErrorCallback): void;
+  putCookie (cookie: tough.Cookie, cb: tough.ErrorCallback): void
   /** @inheritdoc */
-  putCookie(cookie: tough.Cookie): Promise<void>;
+  putCookie (cookie: tough.Cookie): Promise<void>
   /** @inheritdoc */
   putCookie (cookie: tough.Cookie, cb?: tough.ErrorCallback): (void | Promise<void>) {
     if (this.synchronous) {
@@ -477,9 +477,9 @@ export default class FileCookieStore extends tough.Store {
   }
 
   /** @inheritdoc */
-  updateCookie(oldCookie: tough.Cookie, newCookie: tough.Cookie, cb: tough.ErrorCallback): void;
+  updateCookie (oldCookie: tough.Cookie, newCookie: tough.Cookie, cb: tough.ErrorCallback): void
   /** @inheritdoc */
-  updateCookie(oldCookie: tough.Cookie, newCookie: tough.Cookie): Promise<void>;
+  updateCookie (oldCookie: tough.Cookie, newCookie: tough.Cookie): Promise<void>
   /** @inheritdoc */
   updateCookie (oldCookie: tough.Cookie, newCookie: tough.Cookie, cb?: tough.ErrorCallback): (void | Promise<void>) {
     // TODO delete old cookie?
@@ -491,9 +491,9 @@ export default class FileCookieStore extends tough.Store {
   }
 
   /** @inheritdoc */
-  removeCookie(domain: string, path: string, key: string, cb: tough.ErrorCallback): void;
+  removeCookie (domain: string, path: string, key: string, cb: tough.ErrorCallback): void
   /** @inheritdoc */
-  removeCookie(domain: string, path: string, key: string): Promise<void>;
+  removeCookie (domain: string, path: string, key: string): Promise<void>
   /** @inheritdoc */
   removeCookie (domain: string, path: string, key: string, cb?: tough.ErrorCallback): (void | Promise<void>) {
     if (this.synchronous) {
@@ -568,9 +568,9 @@ export default class FileCookieStore extends tough.Store {
   }
 
   /** @inheritdoc */
-  removeCookies(domain: string, path: tough.Nullable<string>, cb: tough.ErrorCallback): void;
+  removeCookies (domain: string, path: tough.Nullable<string>, cb: tough.ErrorCallback): void
   /** @inheritdoc */
-  removeCookies(domain: string, path: tough.Nullable<string>): Promise<void>;
+  removeCookies (domain: string, path: tough.Nullable<string>): Promise<void>
   /** @inheritdoc */
   removeCookies (domain: string, path: tough.Nullable<string>, cb?: tough.ErrorCallback): (void | Promise<void>) {
     if (this.synchronous) {
@@ -640,9 +640,9 @@ export default class FileCookieStore extends tough.Store {
   }
 
   /** @inheritdoc */
-  removeAllCookies(cb: tough.ErrorCallback): void;
+  removeAllCookies (cb: tough.ErrorCallback): void
   /** @inheritdoc */
-  removeAllCookies(): Promise<void>;
+  removeAllCookies (): Promise<void>
   /** @inheritdoc */
   removeAllCookies (cb?: tough.ErrorCallback): (void | Promise<void>) {
     if (this.synchronous) {
@@ -695,9 +695,9 @@ export default class FileCookieStore extends tough.Store {
   }
 
   /** @inheritdoc */
-  getAllCookies(cb: tough.Callback<tough.Cookie[]>): void;
+  getAllCookies (cb: tough.Callback<tough.Cookie[]>): void
   /** @inheritdoc */
-  getAllCookies(): Promise<tough.Cookie[]>;
+  getAllCookies (): Promise<tough.Cookie[]>
   /** @inheritdoc */
   getAllCookies (cb?: tough.Callback<tough.Cookie[]>): (void | Promise<tough.Cookie[]>) {
     if (this.synchronous) {

@@ -6,9 +6,9 @@ A JSON file store implementation for [tough-cookie][0] module
 
 [![Version npm](https://img.shields.io/npm/v/tough-cookie-file-store.svg)](https://www.npmjs.com/package/tough-cookie-file-store)
 [![npm Downloads](https://img.shields.io/npm/dw/tough-cookie-file-store.svg)](https://npmcharts.com/compare/tough-cookie-file-store?minimal=true)
-[![Tests Status](https://github.com/ivanmarban/tough-cookie-file-store/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/ivanmarban/tough-cookie-file-store/actions/workflows/tests.yml)
+[![Tests Status](https://github.com/ivanmarban/tough-cookie-file-store/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/ivanmarban/tough-cookie-file-store/actions/workflows/ci.yaml)
 [![Coverage Status](https://codecov.io/gh/ivanmarban/tough-cookie-file-store/graph/badge.svg?token=J7gn5JV9dd)](https://codecov.io/gh/ivanmarban/tough-cookie-file-store)
-[![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
+[![neostandard javascript style](https://img.shields.io/badge/code_style-neostandard-7fffff?style=flat&labelColor=ff80ff)](https://github.com/neostandard/neostandard)
 
 ## Installation
 ``` sh
