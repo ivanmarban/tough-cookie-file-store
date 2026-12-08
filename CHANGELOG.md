@@ -6,8 +6,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [v4.0.0] - 2026-12-08
 ### Changed
-- **Breaking:** supported Node.js versions are now `^22.0.0 || ^24.0.0 || ^26.0.0` (previously `>=16`)
+- [#33][7] **Breaking:** supported Node.js versions are now `^22.0.0 || ^24.0.0 || ^26.0.0` (previously `>=16`)
 - Minimum `tough-cookie` version raised to `^6.1.0`
 - Migrated to ESLint 10 with flat config (`eslint.config.js`), replacing `standard` with `neostandard`
 - Updated to TypeScript 6
@@ -91,8 +93,9 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [v1.0.0] - 2016-02-10
 - Initial version.
 
-[unreleased]: https://github.com/ivanmarban/tough-cookie-file-store/compare/v3.3.0...master
-[v3.3.0]: https://github.com/ivanmarban/tough-cookie-file-store/compare/v3.2.2...v3.3.0
+[unreleased]: https://github.com/ivanmarban/tough-cookie-file-store/compare/v4.0.0...master
+[v4.0.0]: https://github.com/ivanmarban/tough-cookie-file-store/compare/v3.3.0...v4.0.0
+[v3.3.0]: https://github.com/ivanmarban/tough-cookie-file-store/compare/v3.2.1...v3.3.0
 [v3.2.1]: https://github.com/ivanmarban/tough-cookie-file-store/compare/v3.2.0...v3.2.1
 [v3.2.0]: https://github.com/ivanmarban/tough-cookie-file-store/compare/v3.1.0...v3.2.0
 [v3.1.0]: https://github.com/ivanmarban/tough-cookie-file-store/compare/v3.0.2...v3.1.0
@@ -114,3 +117,4 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 [4]: https://github.com/ivanmarban/tough-cookie-file-store/pull/24
 [5]: https://github.com/ivanmarban/tough-cookie-file-store/pull/26
 [6]: https://github.com/ivanmarban/tough-cookie-file-store/pull/29
+[7]: https://github.com/ivanmarban/tough-cookie-file-store/pull/33
