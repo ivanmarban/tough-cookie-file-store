@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Changed
+- **Breaking:** supported Node.js versions are now `^22.0.0 || ^24.0.0 || ^26.0.0` (previously `>=16`)
+- Minimum `tough-cookie` version raised to `^6.1.0`
+- Migrated to ESLint 10 with flat config (`eslint.config.js`), replacing `standard` with `neostandard`
+- Updated to TypeScript 6
+- Updated dev dependencies (`jest`, `chai`, `eslint-plugin-jsdoc`), added `@types/node`
+- CI now runs on Node.js 22, 24 and 26
+
+### Fixed
+- README: tests badge link now points to the `ci.yaml` workflow
 
 ## [v3.3.0] - 2025-12-12
 ### Added
